@@ -6,18 +6,17 @@ Personal profile repository – projects and algorithm practice in Python and Ja
 
 B.Sc. in Informatics
 
-Interested in backend development, SQL, problem solving, data structures & algorithms.
+Interested in development, SQL, problem solving, data structures & algorithms and data science.
 
 ## About me
 - Experience in L1 application support and production monitoring
 - Investigated incidents using SQL queries and making scripts
-- Monitored batch jobs in mainframe and Informatica Cloud
-- Troubleshot system and data issues in business-critical applications
+- Monitored jobs in mainframe and Informatica Cloud
 - Currently strengthening programming fundamentals in Python and Java
 
 ## Currently learning
-- Python
-- Improving Java fundamentals
+- Python basics.
+- Improving Java fundamentals.
 - Data Structures & Algorithms
 - Writing clean and readable code
 - Building small practical projects
