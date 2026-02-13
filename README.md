@@ -6,7 +6,7 @@ Personal profile repository – projects and algorithm practice in Python and Ja
 
 B.Sc. in Informatics
 
-Interested in backend development, SQL, problem solving, and data structures & algorithms.
+Interested in backend development, SQL, problem solving, data structures & algorithms.
 
 ## About me
 - Experience in L1 application support and production monitoring
